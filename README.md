@@ -39,6 +39,7 @@
 - [Awesome GPTs](https://awesomegpt.vip/) — Curated GPTs from academic assistants to programming copilots.
 - [Awesome Open Source AI](https://awesomeosai.com/) — Foundational models, tools, and frameworks for open-source AI.
 - [Awesome Generative AI](https://generative-ai-hub.gitbook.io/awesomegenerativeai) — Comprehensive guide to generative AI resources.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Curated robot-learning tools, datasets, benchmarks, and hardware references.
 
 ---
 
